@@ -9,14 +9,14 @@ const SRC = {
   ata: { t: 'American Tinnitus Association — Sound Therapy', u: 'https://www.ata.org/about-tinnitus/sound-therapy/' },
   aao: { t: 'AAO-HNSF Clinical Practice Guideline: Tinnitus (2014)', u: 'https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tinnitus/' },
   who: { t: 'WHO-ITU standard: Safe listening devices and systems', u: 'https://www.who.int/publications/i/item/9789241515276' },
-  cochrane: { t: 'Sound therapy (masking) in the management of tinnitus in adults — Cochrane Review (2018)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7390392/' },
+  cochrane: { t: 'Sound therapy (using amplification devices and/or sound generators) for tinnitus — Cochrane Review (2018)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6517157/' },
   mixing: { t: 'Tinnitus retraining therapy: mixing point and total masking are equally effective (JAAA, 2012)', u: 'https://pubmed.ncbi.nlm.nih.gov/22609540/' },
   bbn: { t: 'A mixed-methods trial of broad band noise and nature sounds for tinnitus therapy (2017)', u: 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5343046/' },
   pitch: { t: 'Self-administered tinnitus pitch matching versus a conventional audiometric procedure (2017)', u: 'https://www.ncbi.nlm.nih.gov/pubmed/28423381' },
   okamoto: { t: 'Listening to tailor-made notched music reduces tinnitus loudness — Okamoto et al., PNAS (2010)', u: 'https://pubmed.ncbi.nlm.nih.gov/20080545/' },
   teismann: { t: 'Short and intense tailor-made notched music training against tinnitus — Teismann et al., PLoS ONE (2011)', u: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0024685' },
   wunderlich: { t: 'Impact of spectral notch width on plasticity and clinical effect — Wunderlich et al., PLoS ONE (2015)', u: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138595' },
-  stein: { t: 'Clinical trial on tonal tinnitus with tailor-made notched music training — Stein et al. (2016)', u: 'https://pubmed.ncbi.nlm.nih.gov/27838685/' },
+  stein: { t: 'Clinical trial on tonal tinnitus with tailor-made notched music training — Stein et al. (2016)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4797223/' },
   ipod: { t: 'Evaluation of iPod-based automated tinnitus pitch matching (2015)', u: 'https://pubmed.ncbi.nlm.nih.gov/25690779/' },
   ri: { t: 'Systematic review of sound stimulation to elicit tinnitus residual inhibition (ASHA Evidence Maps)', u: 'https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/92f96cdd-cf44-ed11-8139-005056834e2b' },
   sleepf: { t: 'Sleep Foundation — How to sleep with tinnitus', u: 'https://www.sleepfoundation.org/physical-health/how-to-sleep-with-tinnitus' },
@@ -209,7 +209,7 @@ PAGES.push({
 const learn = (o) => PAGES.push(Object.assign({ type: 'article' }, o, { path: 'learn/' + o.slug + '/' }));
 
 learn({
-  slug: 'tinnitus-sound-masking',
+  slug: 'tinnitus-sound-masking', updated: '2026-12-26',
   title: 'What Is Tinnitus Masking? How It Works and How to Use It',
   description: 'Tinnitus masking in plain language: what it does, partial vs total masking, the mixing point, what the evidence says, and how to try it safely at home.',
   h1: 'What is tinnitus masking?',
@@ -220,7 +220,7 @@ learn({
 <h2>Partial versus total masking</h2>
 <p><strong>Total masking</strong> sets the sound loud enough that you cannot hear the tinnitus at all. <strong>Partial masking</strong> sets it where the two blend — the "mixing point" in tinnitus retraining therapy. A study comparing the two found them equally effective, and partial masking avoids loud listening and is thought to support habituation (the brain learning to treat the tinnitus as unimportant). Most guidance, and Find My Quiet Sound’s defaults, favour partial masking.</p>
 <h2>What the evidence says</h2>
-<p>A Cochrane review of sound therapy (2018) found the research too limited to say that sound alone reduces tinnitus severity more than other care, but also found no harm, and noted that sound is widely used and valued by patients. The AAO-HNSF guideline says clinicians <em>may</em> offer sound therapy to patients with persistent, bothersome tinnitus. In other words: a reasonable, low-risk tool for comfort, not an established treatment.</p>
+<p>A Cochrane review of sound therapy (2018) found the research too limited to say that sound alone reduces tinnitus severity more than other care. None of its eight studies assessed side effects, so the review cannot show whether sound therapy is safe or harmful. The AAO-HNSF guideline says clinicians <em>may</em> offer sound therapy to patients with persistent, bothersome tinnitus. In other words: a reasonable option for comfort, not an established treatment.</p>
 <h2>Which sounds?</h2>
 <p>Broadband noise (white, pink, brown) and nature sounds are the most used. One trial found broadband noise reduced tinnitus symptom scores more than nature sounds over eight weeks, while many people simply prefer nature sounds — and preference predicts whether you will keep using it. Read <a href="/learn/white-vs-pink-vs-brown-noise/">white vs pink vs brown noise</a> and <a href="/learn/nature-sounds-vs-noise-for-tinnitus/">nature sounds vs noise</a>.</p>
 <h2>How to try it at home</h2>
