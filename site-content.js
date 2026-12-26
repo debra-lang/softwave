@@ -739,7 +739,7 @@ trust({
 <p>No account is required. Your settings, results and creations — including saved mixes, experiment feedback, your Find My Tinnitus Sound result and your Sound Response sessions and profile — stay in local storage on your device. Website visitors can choose to allow limited Google Analytics, which counts visits and pages, four anonymous product interactions (a sound started, 30 seconds of listening, Help Me Find My Sound started or completed) and, for Sound Response, which steps of the experiment were reached (opened, safety accepted, session started or completed, profile viewed) — never which sound, ratings, responses, results or anything you enter. The current iPhone app does not use Google Analytics. See <a href="/privacy/">Privacy</a>.</p>`,
 });
 trust({
-  path: 'research-and-sources/', title: 'Research & Sources Behind Find My Quiet Sound',
+  path: 'research-and-sources/', updated: '2026-12-26', title: 'Research & Sources Behind Find My Quiet Sound',
   description: 'The guidelines, reviews and studies that inform Find My Quiet Sound’s guidance and experiments, with evidence levels and what each source does and does not support.',
   h1: 'Research &amp; sources',
   body: `
@@ -747,7 +747,7 @@ trust({
 <h2>In plain English</h2>
 <ul>
 <li><strong>What sound masking is.</strong> Adding a steady, pleasant external sound so that tinnitus is partly covered and easier to ignore. It manages the experience; it does not change the tinnitus itself.</li>
-<li><strong>What is reasonably established.</strong> Tinnitus is common and usually linked to the hearing system; a hearing evaluation is the standard first step. Sound at a low level is widely used, low-risk, and valued by many people; clinical guidelines say it <em>may</em> be offered for bothersome tinnitus. Counselling approaches such as CBT have the best evidence for reducing distress. Slow breathing is well supported for relaxation.</li>
+<li><strong>What is reasonably established.</strong> Tinnitus is common and usually linked to the hearing system; a hearing evaluation is the standard first step. Sound therapy is commonly used in tinnitus care, and the AAO-HNSF guideline says clinicians <em>may</em> offer it for persistent, bothersome tinnitus. None of the eight studies in the 2018 Cochrane review of sound therapy assessed side effects, so that review cannot show whether it is safe or harmful. Counselling approaches such as CBT have the best evidence for reducing distress. Slow breathing is well supported for relaxation.</li>
 <li><strong>What is still uncertain.</strong> Whether any particular sound (white, pink, brown, nature) is better than another; whether sound alone reduces tinnitus severity over the long term; notched sound, pulsed tones and "neuromodulation" patterns (mixed or inconclusive trials); and everything we label experimental here.</li>
 <li><strong>Why individual preference matters.</strong> In the studies that compared sounds, responses varied widely between people and preference predicted whether someone kept using a sound. That is why Find My Quiet Sound is built around discovery and comparison rather than one recommended sound.</li>
 <li><strong>Why experiments are labelled experimental.</strong> When the evidence for an idea is limited, mixed, or borrowed from another field, the label says so, and the experiment asks only how it felt to you. That feedback stays on your device.</li>
