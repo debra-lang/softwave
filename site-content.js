@@ -8,6 +8,7 @@ const SRC = {
   nidcd: { t: 'NIDCD — Tinnitus (National Institute on Deafness and Other Communication Disorders)', u: 'https://www.nidcd.nih.gov/health/tinnitus' },
   ata: { t: 'American Tinnitus Association — Sound Therapy', u: 'https://www.ata.org/about-tinnitus/sound-therapy/' },
   aao: { t: 'AAO-HNSF Clinical Practice Guideline: Tinnitus (2014)', u: 'https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tinnitus/' },
+  aao2026: { t: 'AAO-HNSF Clinical Practice Guideline: Tinnitus Update (2026)', u: 'https://pubmed.ncbi.nlm.nih.gov/42861423/' },
   who: { t: 'WHO-ITU standard: Safe listening devices and systems', u: 'https://www.who.int/publications/i/item/9789241515276' },
   cochrane: { t: 'Sound therapy (using amplification devices and/or sound generators) for tinnitus — Cochrane Review (2018)', u: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6517157/' },
   mixing: { t: 'Tinnitus retraining therapy: mixing point and total masking are equally effective (JAAA, 2012)', u: 'https://pubmed.ncbi.nlm.nih.gov/22609540/' },
@@ -220,14 +221,14 @@ learn({
 <h2>Partial versus total masking</h2>
 <p><strong>Total masking</strong> sets the sound loud enough that you cannot hear the tinnitus at all. <strong>Partial masking</strong> sets it where the two blend — the "mixing point" in tinnitus retraining therapy. A study comparing the two found them equally effective, and partial masking avoids loud listening and is thought to support habituation (the brain learning to treat the tinnitus as unimportant). Most guidance, and Find My Quiet Sound’s defaults, favour partial masking.</p>
 <h2>What the evidence says</h2>
-<p>A Cochrane review of sound therapy (2018) found the research too limited to say that sound alone reduces tinnitus severity more than other care. None of its eight studies assessed side effects, so the review cannot show whether sound therapy is safe or harmful. The AAO-HNSF guideline says clinicians <em>may</em> offer sound therapy to patients with persistent, bothersome tinnitus. In other words: a reasonable option for comfort, not an established treatment.</p>
+<p>A Cochrane review of sound therapy (2018) found the research too limited to say that sound alone reduces tinnitus severity more than other care. None of its eight studies assessed side effects, so the review cannot show whether sound therapy is safe or harmful. The 2026 AAO-HNSF guideline says clinicians <em>may</em> recommend sound enrichment to patients with persistent, bothersome tinnitus. In other words: a reasonable option for comfort, not an established treatment.</p>
 <h2>Which sounds?</h2>
 <p>Broadband noise (white, pink, brown) and nature sounds are the most used. One trial found broadband noise reduced tinnitus symptom scores more than nature sounds over eight weeks, while many people simply prefer nature sounds — and preference predicts whether you will keep using it. Read <a href="/learn/white-vs-pink-vs-brown-noise/">white vs pink vs brown noise</a> and <a href="/learn/nature-sounds-vs-noise-for-tinnitus/">nature sounds vs noise</a>.</p>
 <h2>How to try it at home</h2>
 <ol><li>Open the <a href="/tinnitus-sound-generator/">sound generator</a> and pick one sound.</li><li>Raise the level slowly until it just blends with the tinnitus.</li><li>Use it in the situations where tinnitus bothers you most — quiet rooms, bedtime, concentration.</li><li>Give a sound a few days before judging it; change sound rather than turning up.</li></ol>
 <h2>When masking is not enough</h2>
 <p>If tinnitus is persistent and distressing, ask a professional about counselling approaches such as cognitive behavioural therapy (the best-supported option for tinnitus distress), hearing aids if you have hearing loss, and a hearing evaluation if you have not had one.</p>`,
-  sources: ['cochrane', 'mixing', 'aao', 'bbn', 'ata', 'nidcd'],
+  sources: ['cochrane', 'mixing', 'aao2026', 'bbn', 'ata', 'nidcd'],
 });
 
 learn({
@@ -747,13 +748,13 @@ trust({
 <h2>In plain English</h2>
 <ul>
 <li><strong>What sound masking is.</strong> Adding a steady, pleasant external sound so that tinnitus is partly covered and easier to ignore. It manages the experience; it does not change the tinnitus itself.</li>
-<li><strong>What is reasonably established.</strong> Tinnitus is common and usually linked to the hearing system; a hearing evaluation is the standard first step. Sound therapy is commonly used in tinnitus care, and the AAO-HNSF guideline says clinicians <em>may</em> offer it for persistent, bothersome tinnitus. None of the eight studies in the 2018 Cochrane review of sound therapy assessed side effects, so that review cannot show whether it is safe or harmful. Counselling approaches such as CBT have the best evidence for reducing distress. Slow breathing is well supported for relaxation.</li>
+<li><strong>What is reasonably established.</strong> Tinnitus is common and usually linked to the hearing system; a hearing evaluation is the standard first step. Sound therapy is commonly used in tinnitus care, and the 2026 AAO-HNSF guideline says clinicians <em>may</em> recommend sound enrichment for persistent, bothersome tinnitus. None of the eight studies in the 2018 Cochrane review of sound therapy assessed side effects, so that review cannot show whether it is safe or harmful. Counselling approaches such as CBT have the best evidence for reducing distress. Slow breathing is well supported for relaxation.</li>
 <li><strong>What is still uncertain.</strong> Whether any particular sound (white, pink, brown, nature) is better than another; whether sound alone reduces tinnitus severity over the long term; notched sound, pulsed tones and "neuromodulation" patterns (mixed or inconclusive trials); and everything we label experimental here.</li>
 <li><strong>Why individual preference matters.</strong> In the studies that compared sounds, responses varied widely between people and preference predicted whether someone kept using a sound. That is why Find My Quiet Sound is built around discovery and comparison rather than one recommended sound.</li>
 <li><strong>Why experiments are labelled experimental.</strong> When the evidence for an idea is limited, mixed, or borrowed from another field, the label says so, and the experiment asks only how it felt to you. That feedback stays on your device.</li>
 </ul>
 <h2>Guidelines and organisations</h2>
-<ul>${['nidcd', 'ata', 'aao', 'who', 'informed'].map(k => `<li><a href="${SRC[k].u}" rel="noopener">${SRC[k].t}</a></li>`).join('')}</ul>
+<ul>${['nidcd', 'ata', 'aao2026', 'aao', 'who', 'informed'].map(k => `<li><a href="${SRC[k].u}" rel="noopener">${SRC[k].t}</a>${k === 'aao' ? ' — earlier edition, updated in 2026' : ''}</li>`).join('')}</ul>
 <h2>Reviews and trials on sound</h2>
 <ul>${['cochrane', 'mixing', 'bbn', 'tmnmt', 'ri', 'harvard'].map(k => `<li><a href="${SRC[k].u}" rel="noopener">${SRC[k].t}</a></li>`).join('')}</ul>
 <h2>Pitch matching</h2>
